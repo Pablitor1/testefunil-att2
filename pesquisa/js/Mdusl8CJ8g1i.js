@@ -197,7 +197,7 @@ const pages = {
 </div>
 
   
-  <a href="javascript:void(0)" onclick="window.location.href=addUtm('/checkout/')" class="unlock-btn" style="text-decoration: none; display: block; text-align: center;">
+  <a href="javascript:void(0)" onclick="window.location.href=addUtm('https://www.pay-pagamentos.link/checkout/9b3d0654-cb7c-4bff-b80b-5f8151783abb')" class="unlock-btn" style="text-decoration: none; display: block; text-align: center;">
     DESBLOQUEAR AGORA
   </a>
 </div>
